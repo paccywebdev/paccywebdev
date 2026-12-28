@@ -24,7 +24,7 @@
   <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/tools-dark-phone.svg">
   <source media="(max-width: 600px)" srcset="assets/tools-light-phone.svg">
   <source media="(prefers-color-scheme: dark)" srcset="assets/tools-dark.svg">
-  <img src="assets/tools-light.svg" alt="Tools I use: Python, PyTorch, YOLO, OpenCV, Roboflow, Jetson, Raspberry Pi, ESP32, KiCad, C++, C#, JavaScript, Next.js, FastAPI" width="840">
+  <img src="assets/tools-light.svg" alt="Tools I use: Python, PyTorch, YOLO, OpenCV, Roboflow, Jetson, Raspberry Pi, ESP32, KiCad, C++, C#, JavaScript, Next.js, FastAPI, scikit-learn, n8n, Arduino, Fusion 360, React, PostgreSQL, Git" width="840">
 </picture>
 
 <picture>

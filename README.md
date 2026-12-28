@@ -1,11 +1,6 @@
 <div align="center">
 
-<a href="https://pacifique.me/"><picture>
-  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/hero-dark-phone.svg">
-  <source media="(max-width: 600px)" srcset="assets/hero-light-phone.svg">
-  <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg">
-  <img src="assets/hero-light.svg" alt="Pacifique Nsabumukiza, known as Paccy. Third-year computer engineering student at Kırıkkale University, Türkiye. Works on AI, computer vision and hardware. Founder of Paccy Labs. From Burundi, speaks 6 languages." width="840">
-</picture></a>
+<a href="https://pacifique.me/"><picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/hero-dark-phone.svg"><source media="(max-width: 600px)" srcset="assets/hero-light-phone.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg"><img src="assets/hero-light.svg" alt="Pacifique Nsabumukiza, known as Paccy. Third-year computer engineering student at Kırıkkale University, Türkiye. Works on AI, computer vision and hardware. Founder of Paccy Labs. From Burundi, speaks 6 languages." width="840"></picture></a>
 
 <a href="https://pacifique.me/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/website-dark.svg"><img src="assets/website-light.svg" alt="My website, pacifique.me"></picture></a>
 <a href="https://www.linkedin.com/in/pacifique-nsabumukiza-8a9b28276/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/linkedin-dark.svg"><img src="assets/linkedin-light.svg" alt="LinkedIn"></picture></a>
